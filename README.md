@@ -1,0 +1,1 @@
+# nova-scalper-ai
